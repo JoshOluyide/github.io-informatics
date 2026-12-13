@@ -1,0 +1,197 @@
+/* Shared stylesheet for Josh Oluyide's I101 Portfolio (used by index.html and work.html) */
+
+:root {
+  --bg: #f6f3ee;
+  --card: #ffffff;
+  --ink: #1f2430;
+  --muted: #5b6270;
+  --accent: #990000;      /* IU crimson */
+  --accent-soft: #f3e3e3;
+  --border: #e3ddd3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* ---------- Header and navigation ---------- */
+header {
+  background: var(--accent);
+  color: white;
+  padding: 24px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+header p {
+  margin: 4px 0 0;
+  opacity: 0.9;
+}
+
+nav {
+  margin-top: 14px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 12px;
+  padding: 6px 14px;
+  border: 2px solid white;
+  border-radius: 20px;
+}
+
+nav a:hover,
+nav a.current {
+  background: white;
+  color: var(--accent);
+}
+
+/* ---------- Main layout ---------- */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 20px 50px;
+}
+
+h2 {
+  color: var(--accent);
+  border-bottom: 3px solid var(--accent-soft);
+  padding-bottom: 6px;
+}
+
+h3 {
+  margin-top: 0;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* ---------- About Me ---------- */
+.about {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px 28px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.about ul {
+  padding-left: 22px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 10px;
+  background: var(--accent);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.button:hover {
+  background: #6e0000;
+}
+
+/* ---------- My Work cards ---------- */
+.my-work {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.work-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 6px solid var(--accent);
+  border-radius: 12px;
+  padding: 24px 28px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.work-card iframe {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: white;
+}
+
+.p5-frame {
+  height: 460px;
+}
+
+.strudel-frame {
+  height: 480px;
+}
+
+.caption {
+  color: var(--muted);
+}
+
+.project-link {
+  font-weight: bold;
+}
+
+/* ---------- R visualizations ---------- */
+figure {
+  margin: 24px 0;
+}
+
+figure img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+figcaption {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-top: 8px;
+}
+
+/* ---------- Reflection and footer ---------- */
+.reflection {
+  background: var(--accent-soft);
+  border-radius: 12px;
+  padding: 20px 28px;
+  margin-top: 40px;
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  padding: 20px;
+}
+
+/* Favorite music dropdown on About Me */
+details {
+  background: var(--accent-soft);
+  border-radius: 8px;
+  padding: 10px 16px;
+  margin: 12px 0;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
